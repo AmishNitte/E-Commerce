@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sign Up - Provogue</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Create Your Account</h1>
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="signin.html">Sign In</a>
+    </nav>
+  </header>
+
+  <main>
+    <form action="#" method="post" class="form-container">
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="email">Email ID:</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password" minlength="8" required />
+
+      <label for="phone">Phone Number:</label>
+      <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit number" required />
+
+      <label for="dob">Date of Birth:</label>
+      <input type="date" id="dob" name="dob" required />
+
+      <label for="place">Place:</label>
+      <input type="text" id="place" name="place" required />
+
+      <button type="submit">Sign Up</button>
+    </form>
+  </main>
+  <p><center>Already have an account?
+    <a href="signin.html">Click Here</a></center>
+  </p>
+  <footer>
+    <p><a href="#">Instagram</a>
+      <a href="#">Youtube</a>
+      <a href="#">Facebook</a><br />&copy; 2025 All rights reserved</p>
+  </footer>
+</body>
+</html>
